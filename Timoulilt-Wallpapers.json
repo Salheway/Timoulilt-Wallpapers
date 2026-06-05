@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "appName": "Timoulilt Wallpapers",
   "shortName": "WallTimo",
   "developer": "MUSTAPHA SALHAOUI",
@@ -33,73 +33,345 @@
     }
   ],
   "wallpapers": [
-    { "id": 1, "category": "monuments", "featured": false, "imageUrl": "https://i.ibb.co/PvPwtZkZ/Chat-GPT-Image-Jun-3-2026-01-07-12-PM.png" },
-    { "id": 2, "category": "monuments", "featured": true, "imageUrl": "https://i.ibb.co/mVwhLcKC/Chat-GPT-Image-Jun-3-2026-01-13-00-PM.png" },
-    { "id": 3, "category": "monuments", "featured": false, "imageUrl": "https://i.ibb.co/1YxrVV0J/Chat-GPT-Image-Jun-3-2026-01-17-49-PM.png" },
-    { "id": 4, "category": "monuments", "featured": false, "imageUrl": "https://i.ibb.co/6j867ZR/Chat-GPT-Image-Jun-3-2026-01-22-46-PM.png" },
-    { "id": 5, "category": "monuments", "featured": true, "imageUrl": "https://i.ibb.co/1fgXZ1N0/Chat-GPT-Image-Jun-3-2026-10-55-04-PM.png" },
-    { "id": 6, "category": "monuments", "featured": false, "imageUrl": "https://i.ibb.co/Qv085TzS/Chat-GPT-Image-Jun-3-2026-11-34-33-PM.png" },
-    { "id": 7, "category": "monuments", "featured": false, "imageUrl": "https://i.ibb.co/svCQY7kN/Chat-GPT-Image-Jun-3-2026-12-39-35-PM.png" },
-    { "id": 8, "category": "monuments", "featured": false, "imageUrl": "https://i.ibb.co/mVjPgC2v/Chat-GPT-Image-Jun-4-2026-11-08-53-AM.png" },
-    { "id": 9, "category": "mountains", "featured": false, "imageUrl": "https://i.ibb.co/GQScVDVV/Chat-GPT-Image-Jun-4-2026-01-50-35-PM.png" },
-    { "id": 10, "category": "mountains", "featured": true, "imageUrl": "https://i.ibb.co/v6bgFQGp/Chat-GPT-Image-Jun-4-2026-01-51-01-PM.png" },
-    { "id": 11, "category": "mountains", "featured": false, "imageUrl": "https://i.ibb.co/NnJJgccH/Chat-GPT-Image-Jun-4-2026-10-56-07-AM.png" },
-    { "id": 12, "category": "mountains", "featured": false, "imageUrl": "https://i.ibb.co/Tx9DdJNn/Chat-GPT-Image-Jun-4-2026-12-21-46-PM.png" },
-    { "id": 13, "category": "mountains", "featured": false, "imageUrl": "https://i.ibb.co/qFgGqk5h/Chat-GPT-Image-Jun-4-2026-12-42-34-PM.png" },
-    { "id": 14, "category": "mountains", "featured": false, "imageUrl": "https://i.ibb.co/BHc6Q8NN/Chat-GPT-Image-Jun-4-2026-12-45-26-PM.png" },
-    { "id": 15, "category": "mountains", "featured": true, "imageUrl": "https://i.ibb.co/0y14nKhK/Chat-GPT-Image-Jun-4-2026-12-58-36-PM.png" },
-    { "id": 16, "category": "mountains", "featured": false, "imageUrl": "https://i.ibb.co/TMQhscmZ/Chat-GPT-Image-Jun-4-2026-10-57-56-PM.png" },
-    { "id": 17, "category": "mountains", "featured": false, "imageUrl": "https://i.ibb.co/vx1n18bf/Chat-GPT-Image-Jun-4-2026-10-48-44-PM.png" },
-    { "id": 18, "category": "mountains", "featured": false, "imageUrl": "https://i.ibb.co/VcPG4ynJ/Chat-GPT-Image-Jun-4-2026-10-44-52-PM.png" },
-    { "id": 19, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/G3n6LDZR/Chat-GPT-Image-Jun-3-2026-10-40-04-PM.png" },
-    { "id": 20, "category": "village", "featured": true, "imageUrl": "https://i.ibb.co/211SzmBD/Chat-GPT-Image-Jun-3-2026-10-43-31-PM.png" },
-    { "id": 21, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/JW3fdyRg/Chat-GPT-Image-Jun-3-2026-10-44-53-PM.png" },
-    { "id": 22, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/mVsVGPDs/Chat-GPT-Image-Jun-3-2026-11-36-42-PM.png" },
-    { "id": 23, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/ymJHHJJY/Chat-GPT-Image-Jun-4-2026-11-02-33-PM.png" },
-    { "id": 24, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/jP4Vh350/Chat-GPT-Image-Jun-3-2026-01-01-56-PM.png" },
-    { "id": 25, "category": "village", "featured": true, "imageUrl": "https://i.ibb.co/kVY1TCXT/Chat-GPT-Image-Jun-3-2026-01-05-42-PM.png" },
-    { "id": 26, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/7Jf1XqHd/Chat-GPT-Image-Jun-3-2026-10-47-07-PM.png" },
-    { "id": 27, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/d0cp4Mty/Chat-GPT-Image-Jun-3-2026-10-49-58-PM.png" },
-    { "id": 28, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/xvbkJfv/Chat-GPT-Image-Jun-3-2026-12-22-47-PM-1.png" },
-    { "id": 29, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/1t1fmx3x/Chat-GPT-Image-Jun-3-2026-12-31-27-PM.png" },
-    { "id": 30, "category": "village", "featured": true, "imageUrl": "https://i.ibb.co/GfKpq4jP/Chat-GPT-Image-Jun-3-2026-12-32-12-PM.png" },
-    { "id": 31, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/jZVCvHMG/Chat-GPT-Image-Jun-4-2026-01-02-47-PM.png" },
-    { "id": 32, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/B5J4dmz7/Chat-GPT-Image-Jun-4-2026-11-19-53-AM.png" },
-    { "id": 33, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/B5DB5p9f/Chat-GPT-Image-Jun-4-2026-11-22-35-AM.png" },
-    { "id": 34, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/JW13Yqj1/Chat-GPT-Image-Jun-4-2026-11-29-07-AM.png" },
-    { "id": 35, "category": "village", "featured": true, "imageUrl": "https://i.ibb.co/VchxDkcL/Chat-GPT-Image-Jun-4-2026-12-12-32-PM.png" },
-    { "id": 36, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/tTmGTR8p/Chat-GPT-Image-Jun-4-2026-12-52-53-PM.png" },
-    { "id": 37, "category": "village", "featured": false, "imageUrl": "https://i.ibb.co/chwmWWQ5/Chat-GPT-Image-Jun-4-2026-10-53-58-PM.png" },
-    { "id": 38, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/NdgYnjQQ/Chat-GPT-Image-Jun-3-2026-12-37-41-PM.png" },
-    { "id": 39, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/8LJYMqSk/Chat-GPT-Image-Jun-3-2026-12-50-54-PM.png" },
-    { "id": 40, "category": "nature", "featured": true, "imageUrl": "https://i.ibb.co/qYqLSBLd/Chat-GPT-Image-Jun-3-2026-12-56-36-PM.png" },
-    { "id": 41, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/NdyVPMFw/Chat-GPT-Image-Jun-4-2026-11-36-06-AM.png" },
-    { "id": 42, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/tP8296my/Chat-GPT-Image-Jun-4-2026-11-39-03-AM.png" },
-    { "id": 43, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/1kfXgYr/Chat-GPT-Image-Jun-4-2026-11-41-14-AM.png" },
-    { "id": 44, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/7dXzXShw/Chat-GPT-Image-Jun-4-2026-11-50-37-AM.png" },
-    { "id": 45, "category": "nature", "featured": true, "imageUrl": "https://i.ibb.co/3mbTZMNN/Chat-GPT-Image-Jun-4-2026-12-10-46-PM.png" },
-    { "id": 46, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/0jq5Y7Rw/Chat-GPT-Image-Jun-4-2026-12-15-21-PM.png" },
-    { "id": 47, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/9mCNWFy6/Chat-GPT-Image-Jun-4-2026-12-32-58-PM.png" },
-    { "id": 48, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/hRfNWHhM/Chat-GPT-Image-Jun-4-2026-11-00-42-PM.png" },
-    { "id": 49, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/wN3syMJv/Chat-GPT-Image-Jun-4-2026-10-55-46-PM.png" },
-    { "id": 50, "category": "nature", "featured": true, "imageUrl": "https://i.ibb.co/svYSt5RM/Chat-GPT-Image-Jun-4-2026-10-51-11-PM.png" },
-    { "id": 51, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/TMSdY1pJ/Chat-GPT-Image-Jun-4-2026-10-34-30-PM.png" },
-    { "id": 52, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/BK6HT1S5/Chat-GPT-Image-Jun-3-2026-11-38-32-PM.png" },
-    { "id": 53, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/whLVHFqd/Chat-GPT-Image-Jun-4-2026-01-00-46-PM.png" },
-    { "id": 54, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/fdTkBC7P/Chat-GPT-Image-Jun-4-2026-12-26-20-PM.png" },
-    { "id": 55, "category": "nature", "featured": true, "imageUrl": "https://i.ibb.co/wNVJm3gL/Chat-GPT-Image-Jun-3-2026-10-51-41-PM.png" },
-    { "id": 56, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/LXrQyVs6/Chat-GPT-Image-Jun-3-2026-11-44-17-PM.png" },
-    { "id": 57, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/B5GFL8rw/Chat-GPT-Image-Jun-3-2026-12-22-48-PM-2.png" },
-    { "id": 58, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/rLBbDGJ/Chat-GPT-Image-Jun-4-2026-01-44-27-PM.png" },
-    { "id": 59, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/M5RztsPH/Chat-GPT-Image-Jun-4-2026-01-44-40-PM.png" },
-    { "id": 60, "category": "nature", "featured": true, "imageUrl": "https://i.ibb.co/v62n78Yy/Chat-GPT-Image-Jun-4-2026-01-46-34-PM.png" },
-    { "id": 61, "category": "nature", "featured": false, "imageUrl": "https://i.ibb.co/Dg11WK1M/Chat-GPT-Image-Jun-4-2026-01-48-23-PM.png" },
-    { "id": 62, "category": "artistic", "featured": false, "imageUrl": "https://i.ibb.co/t13cCNr/Chat-GPT-Image-Jun-3-2026-12-26-31-PM.png" },
-    { "id": 63, "category": "artistic", "featured": false, "imageUrl": "https://i.ibb.co/rfNL3C94/Chat-GPT-Image-Jun-3-2026-12-29-41-PM.png" },
-    { "id": 64, "category": "artistic", "featured": false, "imageUrl": "https://i.ibb.co/CKfY8fDS/Chat-GPT-Image-Jun-3-2026-12-41-41-PM.png" },
-    { "id": 65, "category": "artistic", "featured": true, "imageUrl": "https://i.ibb.co/m5FTTkvR/Chat-GPT-Image-Jun-3-2026-12-43-44-PM.png" },
-    { "id": 66, "category": "artistic", "featured": false, "imageUrl": "https://i.ibb.co/9mD0nt4C/Chat-GPT-Image-Jun-3-2026-12-46-29-PM.png" },
-    { "id": 67, "category": "artistic", "featured": false, "imageUrl": "https://i.ibb.co/KnTsqxH/Chat-GPT-Image-Jun-4-2026-11-33-01-AM.png" },
-    { "id": 68, "category": "artistic", "featured": false, "imageUrl": "https://i.ibb.co/cSM5MCWf/Chat-GPT-Image-Jun-4-2026-12-37-09-PM.png" }
+    {
+      "id": 1, "category": "monuments", "featured": true, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/mCN6kbMX/Chat-GPT-Image-Jun-3-2026-01-07-12-PM.webp",
+      "fullResolutionUrl": "https://i.ibb.co/PvPwtZkZ/Chat-GPT-Image-Jun-3-2026-01-07-12-PM.png"
+    },
+    {
+      "id": 2, "category": "monuments", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/d0GWYF4j/Chat-GPT-Image-Jun-3-2026-01-13-00-PM.webp",
+      "fullResolutionUrl": "https://i.ibb.co/mVwhLcKC/Chat-GPT-Image-Jun-3-2026-01-13-00-PM.png"
+    },
+    {
+      "id": 3, "category": "monuments", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/NdBX8cpb/Chat-GPT-Image-Jun-3-2026-01-17-49-PM.webp",
+      "fullResolutionUrl": "https://i.ibb.co/1YxrVV0J/Chat-GPT-Image-Jun-3-2026-01-17-49-PM.png"
+    },
+    {
+      "id": 4, "category": "monuments", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/R4BQYfcT/Chat-GPT-Image-Jun-3-2026-01-22-46-PM.webp",
+      "fullResolutionUrl": "https://i.ibb.co/6j867ZR/Chat-GPT-Image-Jun-3-2026-01-22-46-PM.png"
+    },
+    {
+      "id": 5, "category": "monuments", "featured": true, "format": "png", "quality": "8K", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/jkbSFKnB/Chat-GPT-Image-Jun-3-2026-10-55-04-PM.webp",
+      "fullResolutionUrl": "https://i.ibb.co/1fgXZ1N0/Chat-GPT-Image-Jun-3-2026-10-55-04-PM.png"
+    },
+    {
+      "id": 6, "category": "monuments", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/nNq5wYVx/Chat-GPT-Image-Jun-3-2026-11-34-33-PM.webp",
+      "fullResolutionUrl": "https://i.ibb.co/Qv085TzS/Chat-GPT-Image-Jun-3-2026-11-34-33-PM.png"
+    },
+    {
+      "id": 7, "category": "monuments", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/ZzLHnG6q/Chat-GPT-Image-Jun-3-2026-12-39-35-PM.webp",
+      "fullResolutionUrl": "https://i.ibb.co/svCQY7kN/Chat-GPT-Image-Jun-3-2026-12-39-35-PM.png"
+    },
+    {
+      "id": 8, "category": "monuments", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/Cshxv73Q/Chat-GPT-Image-Jun-4-2026-11-08-53-AM.webp",
+      "fullResolutionUrl": "https://i.ibb.co/mVjPgC2v/Chat-GPT-Image-Jun-4-2026-11-08-53-AM.png"
+    },
+    {
+      "id": 9, "category": "mountains", "featured": true, "format": "png", "quality": "8K", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/237W0LCd/chat-gpt-image-jun-4-2026-01-50-35-pm-6a22a70a9adc1.webp",
+      "fullResolutionUrl": "https://i.ibb.co/GQScVDVV/Chat-GPT-Image-Jun-4-2026-01-50-35-PM.png"
+    },
+    {
+      "id": 10, "category": "mountains", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/TBZkKzjt/chat-gpt-image-jun-4-2026-01-51-01-pm-6a22a7575d03a.webp",
+      "fullResolutionUrl": "https://i.ibb.co/v6bgFQGp/Chat-GPT-Image-Jun-4-2026-01-51-01-PM.png"
+    },
+    {
+      "id": 11, "category": "mountains", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/q3BkNNbT/chat-gpt-image-jun-4-2026-10-56-07-am-6a22a75d91e2f.webp",
+      "fullResolutionUrl": "https://i.ibb.co/NnJJgccH/Chat-GPT-Image-Jun-4-2026-10-56-07-AM.png"
+    },
+    {
+      "id": 12, "category": "mountains", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/67Lpwzzn/chat-gpt-image-jun-4-2026-12-21-46-pm-6a22a7677a1cc.webp",
+      "fullResolutionUrl": "https://i.ibb.co/Tx9DdJNn/Chat-GPT-Image-Jun-4-2026-12-21-46-PM.png"
+    },
+    {
+      "id": 13, "category": "mountains", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/VcKKfV1X/chat-gpt-image-jun-4-2026-12-42-34-pm-6a22a771e4d4f.webp",
+      "fullResolutionUrl": "https://i.ibb.co/qFgGqk5h/Chat-GPT-Image-Jun-4-2026-12-42-34-PM.png"
+    },
+    {
+      "id": 14, "category": "mountains", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/dnKZfPM/chat-gpt-image-jun-4-2026-12-45-26-pm-6a22a81f8f687.webp",
+      "fullResolutionUrl": "https://i.ibb.co/BHc6Q8NN/Chat-GPT-Image-Jun-4-2026-12-45-26-PM.png"
+    },
+    {
+      "id": 15, "category": "mountains", "featured": true, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/N6VtTHzt/chat-gpt-image-jun-4-2026-12-58-36-pm-6a22a82586cf4.webp",
+      "fullResolutionUrl": "https://i.ibb.co/0y14nKhK/Chat-GPT-Image-Jun-4-2026-12-58-36-PM.png"
+    },
+    {
+      "id": 16, "category": "mountains", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/67gccvkX/chat-gpt-image-jun-4-2026-10-57-56-pm-6a22a833ba9a9.webp",
+      "fullResolutionUrl": "https://i.ibb.co/TMQhscmZ/Chat-GPT-Image-Jun-4-2026-10-57-56-PM.png"
+    },
+    {
+      "id": 17, "category": "mountains", "featured": false, "format": "png", "quality": "8K", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/13xmxkP/chat-gpt-image-jun-4-2026-10-48-44-pm-6a22a83d6ee85.webp",
+      "fullResolutionUrl": "https://i.ibb.co/vx1n18bf/Chat-GPT-Image-Jun-4-2026-10-48-44-PM.png"
+    },
+    {
+      "id": 18, "category": "mountains", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/7tcn8LPb/chat-gpt-image-jun-4-2026-10-44-52-pm-6a22a8438e27d.webp",
+      "fullResolutionUrl": "https://i.ibb.co/VcPG4ynJ/Chat-GPT-Image-Jun-4-2026-10-44-52-PM.png"
+    },
+    {
+      "id": 19, "category": "village", "featured": true, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/mrDpbXN0/chat-gpt-image-jun-3-2026-10-40-04-pm-6a22a908813b9.webp",
+      "fullResolutionUrl": "https://i.ibb.co/G3n6LDZR/Chat-GPT-Image-Jun-3-2026-10-40-04-PM.png"
+    },
+    {
+      "id": 20, "category": "village", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/JFk3v78m/chat-gpt-image-jun-3-2026-10-43-31-pm-6a22a90e9d33d.webp",
+      "fullResolutionUrl": "https://i.ibb.co/211SzmBD/Chat-GPT-Image-Jun-3-2026-10-43-31-PM.png"
+    },
+    {
+      "id": 21, "category": "village", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/QFDH4hzz/chat-gpt-image-jun-3-2026-10-44-53-pm-6a22a9138a5d1.webp",
+      "fullResolutionUrl": "https://i.ibb.co/JW3fdyRg/Chat-GPT-Image-Jun-3-2026-10-44-53-PM.png"
+    },
+    {
+      "id": 22, "category": "village", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/HTbtv938/chat-gpt-image-jun-3-2026-11-36-42-pm-6a22a91951695.webp",
+      "fullResolutionUrl": "https://i.ibb.co/mVsVGPDs/Chat-GPT-Image-Jun-3-2026-11-36-42-PM.png"
+    },
+    {
+      "id": 23, "category": "village", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/XZChBpyp/chat-gpt-image-jun-4-2026-11-02-33-pm-6a22a931766a4.webp",
+      "fullResolutionUrl": "https://i.ibb.co/ymJHHJJY/Chat-GPT-Image-Jun-4-2026-11-02-33-PM.png"
+    },
+    {
+      "id": 24, "category": "village", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/Ngbg0HcN/chat-gpt-image-jun-3-2026-01-01-56-pm-6a22aab664c3d.webp",
+      "fullResolutionUrl": "https://i.ibb.co/jP4Vh350/Chat-GPT-Image-Jun-3-2026-01-01-56-PM.png"
+    },
+    {
+      "id": 25, "category": "village", "featured": true, "format": "png", "quality": "8K", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/pBG60L1Y/chat-gpt-image-jun-3-2026-01-05-42-pm-6a22aacf47e4f.webp",
+      "fullResolutionUrl": "https://i.ibb.co/kVY1TCXT/Chat-GPT-Image-Jun-3-2026-01-05-42-PM.png"
+    },
+    {
+      "id": 26, "category": "village", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/WWfPnCD2/chat-gpt-image-jun-3-2026-10-47-07-pm-6a22aad31366e.webp",
+      "fullResolutionUrl": "https://i.ibb.co/7Jf1XqHd/Chat-GPT-Image-Jun-3-2026-10-47-07-PM.png"
+    },
+    {
+      "id": 27, "category": "village", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/xthv5tx0/chat-gpt-image-jun-3-2026-10-49-58-pm-6a22aad9400dd.webp",
+      "fullResolutionUrl": "https://i.ibb.co/d0cp4Mty/Chat-GPT-Image-Jun-3-2026-10-49-58-PM.png"
+    },
+    {
+      "id": 28, "category": "village", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/tMfLMVqw/chat-gpt-image-jun-3-2026-12-22-47-pm-1-6a22aae0e4de2.webp",
+      "fullResolutionUrl": "https://i.ibb.co/xvbkJfv/Chat-GPT-Image-Jun-3-2026-12-22-47-PM-1.png"
+    },
+    {
+      "id": 29, "category": "village", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/KpKN6Vzr/chat-gpt-image-jun-3-2026-12-31-27-pm-6a22ab0d1cb0b.webp",
+      "fullResolutionUrl": "https://i.ibb.co/1t1fmx3x/Chat-GPT-Image-Jun-3-2026-12-31-27-PM.png"
+    },
+    {
+      "id": 30, "category": "village", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/tRFt3wS/chat-gpt-image-jun-3-2026-12-32-12-pm-6a22ab1351230.webp",
+      "fullResolutionUrl": "https://i.ibb.co/GfKpq4jP/Chat-GPT-Image-Jun-3-2026-12-32-12-PM.png"
+    },
+    {
+      "id": 31, "category": "village", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/Y4xL5Jtb/chat-gpt-image-jun-4-2026-01-02-47-pm-6a22ab17199c4.webp",
+      "fullResolutionUrl": "https://i.ibb.co/jZVCvHMG/Chat-GPT-Image-Jun-4-2026-01-02-47-PM.png"
+    },
+    {
+      "id": 32, "category": "village", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/bgfkB424/chat-gpt-image-jun-4-2026-11-19-53-am-6a22ab1c3d76c.webp",
+      "fullResolutionUrl": "https://i.ibb.co/B5J4dmz7/Chat-GPT-Image-Jun-4-2026-11-19-53-AM.png"
+    },
+    {
+      "id": 33, "category": "village", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/KxWmyfJX/chat-gpt-image-jun-4-2026-11-22-35-am-6a22ab209915a.webp",
+      "fullResolutionUrl": "https://i.ibb.co/B5DB5p9f/Chat-GPT-Image-Jun-4-2026-11-22-35-AM.png"
+    },
+    {
+      "id": 34, "category": "village", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/BVCcYgCB/chat-gpt-image-jun-4-2026-11-29-07-am-6a22ab269d12c.webp",
+      "fullResolutionUrl": "https://i.ibb.co/JW13Yqj1/Chat-GPT-Image-Jun-4-2026-11-29-07-AM.png"
+    },
+    {
+      "id": 35, "category": "village", "featured": true, "format": "png", "quality": "8K", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/zhmGcRcx/chat-gpt-image-jun-4-2026-12-12-32-pm-6a22ab2ad1dde.webp",
+      "fullResolutionUrl": "https://i.ibb.co/VchxDkcL/Chat-GPT-Image-Jun-4-2026-12-12-32-PM.png"
+    },
+    {
+      "id": 36, "category": "village", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/Mxv0Bh6N/chat-gpt-image-jun-4-2026-12-52-53-pm-6a22ab2f06f04.webp",
+      "fullResolutionUrl": "https://i.ibb.co/tTmGTR8p/Chat-GPT-Image-Jun-4-2026-12-52-53-PM.png"
+    },
+    {
+      "id": 37, "category": "village", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/WRQKyBj/chat-gpt-image-jun-4-2026-10-53-58-pm-6a22ab3a1e820.webp",
+      "fullResolutionUrl": "https://i.ibb.co/chwmWWQ5/Chat-GPT-Image-Jun-4-2026-10-53-58-PM.png"
+    },
+    {
+      "id": 38, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/PvpW5GwW/chat-gpt-image-jun-3-2026-11-38-32-pm-6a22ab9714936.webp",
+      "fullResolutionUrl": "https://i.ibb.co/BK6HT1S5/Chat-GPT-Image-Jun-3-2026-11-38-32-PM.png"
+    },
+    {
+      "id": 39, "category": "nature", "featured": true, "format": "png", "quality": "8K", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/S4TXHtnD/chat-gpt-image-jun-4-2026-01-00-46-pm-6a22ab9c72150.webp",
+      "fullResolutionUrl": "https://i.ibb.co/whLVHFqd/Chat-GPT-Image-Jun-4-2026-01-00-46-PM.png"
+    },
+    {
+      "id": 40, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/tpH6p0sn/chat-gpt-image-jun-4-2026-12-26-20-pm-6a22aba1c51cd.webp",
+      "fullResolutionUrl": "https://i.ibb.co/fdTkBC7P/Chat-GPT-Image-Jun-4-2026-12-26-20-PM.png"
+    },
+    {
+      "id": 41, "category": "nature", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/ksCfqdZX/chat-gpt-image-jun-3-2026-10-51-41-pm-6a22ac0127f18.webp",
+      "fullResolutionUrl": "https://i.ibb.co/wNVJm3gL/Chat-GPT-Image-Jun-3-2026-10-51-41-PM.png"
+    },
+    {
+      "id": 42, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/6cscnctN/chat-gpt-image-jun-3-2026-11-44-17-pm-6a22ac08a80cb.webp",
+      "fullResolutionUrl": "https://i.ibb.co/LXrQyVs6/Chat-GPT-Image-Jun-3-2026-11-44-17-PM.png"
+    },
+    {
+      "id": 43, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/8nmWVSnC/chat-gpt-image-jun-3-2026-12-22-48-pm-2-6a22ac0ee4004.webp",
+      "fullResolutionUrl": "https://i.ibb.co/B5GFL8rw/Chat-GPT-Image-Jun-3-2026-12-22-48-PM-2.png"
+    },
+    {
+      "id": 44, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/HfGx1q27/chat-gpt-image-jun-4-2026-01-44-27-pm-6a22ac1cd5311.webp",
+      "fullResolutionUrl": "https://i.ibb.co/rLBbDGJ/Chat-GPT-Image-Jun-4-2026-01-44-27-PM.png"
+    },
+    {
+      "id": 45, "category": "nature", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/9HhtCKyR/chat-gpt-image-jun-4-2026-01-44-40-pm-6a22ac234c339.webp",
+      "fullResolutionUrl": "https://i.ibb.co/M5RztsPH/Chat-GPT-Image-Jun-4-2026-01-44-40-PM.png"
+    },
+    {
+      "id": 46, "category": "nature", "featured": true, "format": "png", "quality": "8K", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/MxWV4vWq/chat-gpt-image-jun-4-2026-01-46-34-pm-6a22ac3336606.webp",
+      "fullResolutionUrl": "https://i.ibb.co/v62n78Yy/Chat-GPT-Image-Jun-4-2026-01-46-34-PM.png"
+    },
+    {
+      "id": 47, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/5X5GWHfh/chat-gpt-image-jun-4-2026-01-48-23-pm-6a22ac39994c8.webp",
+      "fullResolutionUrl": "https://i.ibb.co/Dg11WK1M/Chat-GPT-Image-Jun-4-2026-01-48-23-PM.png"
+    },
+    {
+      "id": 48, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/PvLJ0Wcb/chat-gpt-image-jun-3-2026-12-37-41-pm-6a22b05932b39.webp",
+      "fullResolutionUrl": "https://i.ibb.co/NdgYnjQQ/Chat-GPT-Image-Jun-3-2026-12-37-41-PM.png"
+    },
+    {
+      "id": 49, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/Xrg9T91F/chat-gpt-image-jun-3-2026-12-50-54-pm-6a22b05ea6359.webp",
+      "fullResolutionUrl": "https://i.ibb.co/8LJYMqSk/Chat-GPT-Image-Jun-3-2026-12-50-54-PM.png"
+    },
+    {
+      "id": 50, "category": "nature", "featured": true, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/gMc8nhWb/chat-gpt-image-jun-3-2026-12-56-36-pm-6a22b0644695c.webp",
+      "fullResolutionUrl": "https://i.ibb.co/qYqLSBLd/Chat-GPT-Image-Jun-3-2026-12-56-36-PM.png"
+    },
+    {
+      "id": 51, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/ZpT5dK68/chat-gpt-image-jun-4-2026-11-36-06-am-6a22b068e98db.webp",
+      "fullResolutionUrl": "https://i.ibb.co/NdyVPMFw/Chat-GPT-Image-Jun-4-2026-11-36-06-AM.png"
+    },
+    {
+      "id": 52, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/hJFqMkbn/chat-gpt-image-jun-4-2026-11-39-03-am-6a22b070194d7.webp",
+      "fullResolutionUrl": "https://i.ibb.co/tP8296my/Chat-GPT-Image-Jun-4-2026-11-39-03-AM.png"
+    },
+    {
+      "id": 53, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/kbdhvfZ/chat-gpt-image-jun-4-2026-11-41-14-am-6a22b07679781.webp",
+      "fullResolutionUrl": "https://i.ibb.co/1kfXgYr/Chat-GPT-Image-Jun-4-2026-11-41-14-AM.png"
+    },
+    {
+      "id": 54, "category": "nature", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/DPsn4NhQ/chat-gpt-image-jun-4-2026-11-50-37-am-6a22b07c57e70.webp",
+      "fullResolutionUrl": "https://i.ibb.co/7dXzXShw/Chat-GPT-Image-Jun-4-2026-11-50-37-AM.png"
+    },
+    {
+      "id": 55, "category": "nature", "featured": true, "format": "png", "quality": "8K", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/MyNzsjwD/chat-gpt-image-jun-4-2026-12-10-46-pm-6a22b4e75e008.webp",
+      "fullResolutionUrl": "https://i.ibb.co/3mbTZMNN/Chat-GPT-Image-Jun-4-2026-12-10-46-PM.png"
+    },
+    {
+      "id": 56, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/6cBBVW1J/chat-gpt-image-jun-4-2026-12-15-21-pm-6a22b4edc91c2.webp",
+      "fullResolutionUrl": "https://i.ibb.co/0jq5Y7Rw/Chat-GPT-Image-Jun-4-2026-12-15-21-PM.png"
+    },
+    {
+      "id": 57, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/1BwnnQH/chat-gpt-image-jun-4-2026-12-32-58-pm-6a22b4f2ca0dd.webp",
+      "fullResolutionUrl": "https://i.ibb.co/9mCNWFy6/Chat-GPT-Image-Jun-4-2026-12-32-58-PM.png"
+    },
+    {
+      "id": 58, "category": "nature", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/cc8xLY02/chat-gpt-image-jun-4-2026-11-00-42-pm-6a22b4fda2787.webp",
+      "fullResolutionUrl": "https://i.ibb.co/hRfNWHhM/Chat-GPT-Image-Jun-4-2026-11-00-42-PM.png"
+    },
+    {
+      "id": 59, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/7JB8XP7f/chat-gpt-image-jun-4-2026-10-55-46-pm-6a22b507c5c66.webp",
+      "fullResolutionUrl": "https://i.ibb.co/wN3syMJv/Chat-GPT-Image-Jun-4-2026-10-55-46-PM.png"
+    },
+    {
+      "id": 60, "category": "nature", "featured": true, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/chxSsxs0/Chat-GPT-Image-Jun-4-2026-10-51-11-PM.webp",
+      "fullResolutionUrl": "https://i.ibb.co/svYSt5RM/Chat-GPT-Image-Jun-4-2026-10-51-11-PM.png"
+    },
+    {
+      "id": 61, "category": "nature", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/SWJkVrb/chat-gpt-image-jun-4-2026-10-34-30-pm-6a22b51cb13ca.webp",
+      "fullResolutionUrl": "https://i.ibb.co/TMSdY1pJ/Chat-GPT-Image-Jun-4-2026-10-34-30-PM.png"
+    },
+    {
+      "id": 62, "category": "artistic", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/vCC5qBJ9/chat-gpt-image-jun-3-2026-12-26-31-pm-6a22ac9a6b977.webp",
+      "fullResolutionUrl": "https://i.ibb.co/t13cCNr/Chat-GPT-Image-Jun-3-2026-12-26-31-PM.png"
+    },
+    {
+      "id": 63, "category": "artistic", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/8gGSHFHS/chat-gpt-image-jun-3-2026-12-29-41-pm-6a22ac9f22696.webp",
+      "fullResolutionUrl": "https://i.ibb.co/rfNL3C94/Chat-GPT-Image-Jun-3-2026-12-29-41-PM.png"
+    },
+    {
+      "id": 64, "category": "artistic", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/YTpBThY1/chat-gpt-image-jun-3-2026-12-41-41-pm-6a22aca4d9a37.webp",
+      "fullResolutionUrl": "https://i.ibb.co/CKfY8fDS/Chat-GPT-Image-Jun-3-2026-12-41-41-PM.png"
+    },
+    {
+      "id": 65, "category": "artistic", "featured": true, "format": "png", "quality": "8K", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/Q3RLfgCg/chat-gpt-image-jun-3-2026-12-43-44-pm-6a22acaa2323b.webp",
+      "fullResolutionUrl": "https://i.ibb.co/m5FTTkvR/Chat-GPT-Image-Jun-3-2026-12-43-44-PM.png"
+    },
+    {
+      "id": 66, "category": "artistic", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/99d2JLrw/chat-gpt-image-jun-3-2026-12-46-29-pm-6a22acb0e3fc8.webp",
+      "fullResolutionUrl": "https://i.ibb.co/9mD0nt4C/Chat-GPT-Image-Jun-3-2026-12-46-29-PM.png"
+    },
+    {
+      "id": 67, "category": "artistic", "featured": false, "format": "png", "quality": "4K UHD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/KjjkqPt6/chat-gpt-image-jun-4-2026-11-33-01-am-6a22acb634a38.webp",
+      "fullResolutionUrl": "https://i.ibb.co/KnTsqxH/Chat-GPT-Image-Jun-4-2026-11-33-01-AM.png"
+    },
+    {
+      "id": 68, "category": "artistic", "featured": false, "format": "png", "quality": "Ultra HD", "premium": false, "views": 0, "downloads": 0,
+      "previewUrl": "https://i.ibb.co/pvRZjQgQ/chat-gpt-image-jun-4-2026-12-37-09-pm-6a22acbe06753.webp",
+      "fullResolutionUrl": "https://i.ibb.co/cSM5MCWf/Chat-GPT-Image-Jun-4-2026-12-37-09-PM.png"
+    }
   ]
 }
